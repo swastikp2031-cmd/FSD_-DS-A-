@@ -1,0 +1,112 @@
+CareerPath AI v1.0.0  |  LLM: Offline mode (dataset-grounded generator — no API key needed)
+Loaded: 36 careers, 40 Q&A, 30 sample profiles
+
+👤 YOU: Hello
+🤖 BOT: Hello! I'm CareerPath AI, your career guide. 👋
+Tell me what you like — e.g. 'I like maths and coding', 'I love drawing', 'I want a government job' — or type 'quiz' for a 5-question career quiz, or 'top careers' to see the highest-paying careers in my dataset.
+----------------------------------------------------------------------
+
+👤 YOU: I like maths and coding
+🤖 BOT: Maths + coding is a strong match for Software Developer, Data Scientist and AI/ML Engineer. Data Scientist averages ~14 LPA in India and AI/ML Engineer ~18 LPA. Start with Python + DSA and build 2-3 projects.
+
+Based on what you told me, here are your best matches:
+
+1. Data Scientist — 92% match | Avg salary ~Rs 14 LPA (8-28 LPA) | Growth: Very High
+   Finds patterns in data and builds models that predict outcomes — from recommending movies to detecting fraud.
+   Skills to learn: Python;SQL;Statistics;Machine Learning;Data Visualisation
+   Roadmap: Learn Python + SQL -> Statistics & Pandas -> Machine Learning -> Build 3 portfolio projects -> Internship -> Apply for Junior Data Scientist roles
+
+2. AI / ML Engineer — 62% match | Avg salary ~Rs 18 LPA (10-40 LPA) | Growth: Very High
+   Builds AI systems — chatbots, image recognition, recommendation engines — and puts them into production.
+   Skills to learn: Python;PyTorch/TensorFlow;Deep Learning;NLP;MLOps
+   Roadmap: Python + Maths -> ML (scikit-learn) -> Deep Learning -> LLM / GenAI projects -> MLOps -> AI Engineer role
+
+3. Software Developer — 45% match | Avg salary ~Rs 12 LPA (6-30 LPA) | Growth: Very High
+   Builds websites, apps and software that millions of people use every day.
+   Skills to learn: Python/Java/JavaScript;DSA;Git;Databases;Problem Solving
+   Roadmap: Learn a language (Python/Java) -> DSA -> Web / App development -> Git + projects -> Internship -> Junior Developer
+
+Want me to compare two of these, or tell you the salary / roadmap of one in detail? Just ask, e.g. 'salary of data scientist'.
+----------------------------------------------------------------------
+
+👤 YOU: salary of a data scientist
+🤖 BOT: A Data Scientist in India earns on average ~14 LPA, with a typical range of 8-28 LPA. Freshers start around 6-10 LPA; experienced scientists at product companies earn 25 LPA or more.
+
+Based on what you told me, here are your best matches:
+
+1. Data Scientist — 95% match | Avg salary ~Rs 14 LPA (8-28 LPA) | Growth: Very High
+   Finds patterns in data and builds models that predict outcomes — from recommending movies to detecting fraud.
+   Skills to learn: Python;SQL;Statistics;Machine Learning;Data Visualisation
+   Roadmap: Learn Python + SQL -> Statistics & Pandas -> Machine Learning -> Build 3 portfolio projects -> Internship -> Apply for Junior Data Scientist roles
+
+2. Data Analyst — 37% match | Avg salary ~Rs 8 LPA (4-16 LPA) | Growth: Very High
+   Turns raw data into charts and reports that help managers make decisions.
+   Skills to learn: Excel;SQL;Power BI/Tableau;Python;Statistics
+   Roadmap: Excel + SQL -> Power BI / Tableau -> Python basics -> Portfolio dashboards -> Analyst role
+
+3. Digital Marketing Manager — 29% match | Avg salary ~Rs 8 LPA (4-18 LPA) | Growth: High
+   Plans online campaigns that help brands reach customers on Google, Instagram and YouTube.
+   Skills to learn: SEO;Google Ads;Social Media;Analytics;Content Strategy
+   Roadmap: Marketing basics -> SEO + Ads -> Analytics -> Run real campaigns -> Portfolio -> Marketing Executive
+
+Want me to compare two of these, or tell you the salary / roadmap of one in detail? Just ask, e.g. 'salary of data scientist'.
+----------------------------------------------------------------------
+
+👤 YOU: how do I become a doctor?
+🤖 BOT: Clear NEET after 12th (Physics, Chemistry, Biology), complete MBBS (5.5 years), do your internship, then NEET-PG for MD/MS specialisation. It is a long path but very stable and respected.
+
+Based on what you told me, here are your best matches:
+
+1. Doctor (MBBS) — 95% match | Avg salary ~Rs 15 LPA (8-40 LPA) | Growth: Very High
+   Diagnoses illness, treats patients and saves lives in hospitals and clinics.
+   Skills to learn: Biology;Empathy;Diagnosis;Communication;Stamina
+   Roadmap: NEET -> MBBS (5.5 yrs) -> Internship -> NEET-PG -> MD/MS -> Practice / hospital role
+
+Want me to compare two of these, or tell you the salary / roadmap of one in detail? Just ask, e.g. 'salary of data scientist'.
+----------------------------------------------------------------------
+
+👤 YOU: I love drawing and design
+🤖 BOT: Drawing and design suit UI/UX Designer (~9 LPA), Graphic Designer (~5 LPA), Architect (~8 LPA) and Fashion Designer (~7 LPA). UI/UX is the highest-paying of these and needs a strong Figma portfolio.
+
+Based on what you told me, here are your best matches:
+
+1. UI/UX Designer — 92% match | Avg salary ~Rs 9 LPA (5-20 LPA) | Growth: High
+   Designs how apps and websites look and feel so they are easy and enjoyable to use.
+   Skills to learn: Figma;User Research;Wireframing;Prototyping;Visual Design
+   Roadmap: Learn design basics -> Figma -> User research -> 3 case-study projects -> Portfolio -> Junior Designer
+
+2. Architect — 81% match | Avg salary ~Rs 8 LPA (4-20 LPA) | Growth: Moderate
+   Designs buildings and spaces that are beautiful, safe and useful.
+   Skills to learn: AutoCAD;SketchUp;Design Thinking;3D Modelling
+   Roadmap: B.Arch -> Internship in firm -> Licence (COA) -> Junior Architect -> Own practice
+
+3. Graphic Designer — 56% match | Avg salary ~Rs 5 LPA (3-12 LPA) | Growth: High
+   Creates logos, posters, ads and visuals that communicate a brand's message.
+   Skills to learn: Photoshop;Illustrator;Canva;Typography;Branding
+   Roadmap: Learn design tools -> Build portfolio -> Freelance / agency internship -> Designer
+
+Want me to compare two of these, or tell you the salary / roadmap of one in detail? Just ask, e.g. 'salary of data scientist'.
+----------------------------------------------------------------------
+
+👤 YOU: top careers
+🤖 BOT: 🏆 Top 5 highest-paying careers in my dataset (India, avg LPA):
+1. Pilot (Commercial) — ~25 LPA (15-60 LPA) | Growth: High
+2. Investment Banker — ~22 LPA (12-50 LPA) | Growth: High
+3. Product Manager — ~20 LPA (12-45 LPA) | Growth: Very High
+4. AI / ML Engineer — ~18 LPA (10-40 LPA) | Growth: Very High
+5. Doctor (MBBS) — ~15 LPA (8-40 LPA) | Growth: Very High
+
+Salary is only one factor — tell me your interests and I'll check the fit too.
+----------------------------------------------------------------------
+
+👤 YOU: compare data scientist vs doctor
+🤖 BOT: ⚖️ Data Scientist vs Doctor (MBBS)
+
+Salary: Data Scientist ~14 LPA (8-28) vs Doctor (MBBS) ~15 LPA (8-40)
+Growth: Very High vs Very High
+Education: B.Tech / B.Sc in CS, Maths or Statistics + ML courses vs MBBS (NEET) + MD/MS specialisation
+Skills: Python;SQL;Statistics;Machine Learning;Data Visualisation vs Biology;Empathy;Diagnosis;Communication;Stamina
+
+Pick Data Scientist if you love data;analytics;statistics;coding;problem solving. Pick Doctor (MBBS) if you love biology;helping people;science;medicine.
+----------------------------------------------------------------------
+

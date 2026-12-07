@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CareerPath AI — Career Guidance Chatbot</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#0f172a;color:#e2e8f0}
+header{background:linear-gradient(90deg,#4f46e5,#06b6d4);padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header h1{margin:0;font-size:22px}header p{margin:2px 0 0;opacity:.9;font-size:13px}
+.badge{background:rgba(255,255,255,.2);padding:6px 12px;border-radius:20px;font-size:12px}
+main{max-width:980px;margin:0 auto;padding:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:14px}
+.card b{color:#7dd3fc}.card small{color:#94a3b8}
+#chat{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:16px;height:460px;overflow-y:auto}
+.msg{max-width:82%;padding:10px 14px;border-radius:14px;margin:8px 0;white-space:pre-wrap;line-height:1.5;font-size:14px}
+.user{background:#4f46e5;margin-left:auto;border-bottom-right-radius:4px}
+.bot{background:#334155;border-bottom-left-radius:4px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chips button{background:#0e7490;color:#fff;border:0;padding:8px 14px;border-radius:20px;cursor:pointer;font-size:13px}
+.chips button:hover{background:#0891b2}
+#form{display:flex;gap:8px}
+#inp{flex:1;padding:12px;border-radius:10px;border:1px solid #475569;background:#0f172a;color:#fff;font-size:15px}
+#form button{padding:12px 22px;border:0;border-radius:10px;background:#4f46e5;color:#fff;font-weight:700;cursor:pointer}
+footer{color:#64748b;font-size:12px;text-align:center;padding:14px}
+</style></head><body>
+<header><div><h1>🎓 CareerPath AI</h1><p>LLM-powered career guidance chatbot — ask in plain English, get a Top-3 career match, salary &amp; roadmap.</p></div><span class="badge" id="model">Loading…</span></header><div style='max-width:980px;margin:14px auto 0;padding:0 20px;color:#94a3b8;font-size:13px'>📄 OUTPUT PAGE — Home screen of the web UI &nbsp;|&nbsp; Run the live app with <code>python career_guidance_chatbot.py --web</code> and open http://localhost:8000</div>
+<main>
+<div class="cards" id="top"><div class="card"><b>Pilot (Commercial)</b><br><small>Transport · ~25 LPA · High</small><br>Flies passenger aircraft safely from one city to another.…</div><div class="card"><b>Investment Banker</b><br><small>Business · ~22 LPA · High</small><br>Helps companies raise money, buy other companies and plan big financial deals.…</div><div class="card"><b>Product Manager</b><br><small>Business · ~20 LPA · Very High</small><br>Decides what a product should do, works with engineers and designers, and launches it.…</div><div class="card"><b>AI / ML Engineer</b><br><small>Technology · ~18 LPA · Very High</small><br>Builds AI systems — chatbots, image recognition, recommendation engines — and puts them into production.…</div></div>
+<div id="chat"><div class="msg bot">Hello! I'm CareerPath AI. 👋 Tell me what you like — e.g. “I like maths and coding”, “I love drawing”, or “I want a government job”. Type “quiz” for a 5-question career quiz.</div></div>
+<div class="chips">
+<button onclick="send('I like maths and coding')">💻 Maths + Coding</button>
+<button onclick="send('I love drawing and design')">🎨 Drawing &amp; Design</button>
+<button onclick="send('salary of a data scientist')">💰 Data Scientist salary</button>
+<button onclick="send('how do I become a doctor?')">🩺 Become a Doctor</button>
+<button onclick="send('quiz')">📝 Take the Quiz</button>
+<button onclick="send('top careers')">🏆 Top Careers</button>
+</div>
+<form id="form" onsubmit="event.preventDefault();send(document.getElementById('inp').value)"><input id="inp" placeholder="Ask about any career… e.g. I like biology but not medicine" autocomplete="off"><button>Send ➤</button></form>
+</main><footer>Dataset: 36 careers · 40 Q&amp;A · 30 sample profiles — Sources: O*NET 31.0 (U.S. Dept. of Labor) + Kaggle Career Recommender / Skill &amp; Career Recommendation datasets. Salaries are indicative India figures (LPA).</footer>
+<script>
+async function load(){ return; } async function load_orig(){const r=await fetch('/api/careers');const j=await r.json();
+document.getElementById('model').textContent='LLM: '+j.model;
+document.getElementById('top').innerHTML=j.top.map(c=>`<div class="card"><b>${c.career}</b><br><small>${c.category} · ~₹${c.avg} LPA · ${c.growth}</small><br>${c.desc}</div>`).join('');}
+async function send(t){t=(t||'').trim();if(!t)return;const chat=document.getElementById('chat');
+chat.innerHTML+=`<div class="msg user"></div>`;chat.lastChild.textContent=t;document.getElementById('inp').value='';
+const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:t})});
+const j=await r.json();chat.innerHTML+=`<div class="msg bot"></div>`;chat.lastChild.textContent=j.reply;chat.scrollTop=chat.scrollHeight;}
+load();
+</script></body></html>

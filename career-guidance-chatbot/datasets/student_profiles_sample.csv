@@ -1,0 +1,31 @@
+student_id,primary_interest,logical_score,verbal_score,creative_score,technical_score,social_score,recommended_career,confidence
+S001,coding,92,70,55,95,60,Software Developer,High
+S002,coding,88,65,50,90,55,Data Scientist,High
+S003,data,90,72,48,88,58,Data Scientist,High
+S004,data,85,68,52,92,50,AI / ML Engineer,High
+S005,design,60,75,95,55,70,UI/UX Designer,High
+S006,design,55,80,92,50,65,Graphic Designer,High
+S007,finance,78,85,45,70,62,Chartered Accountant (CA),Medium
+S008,finance,82,88,40,75,68,Investment Banker,High
+S009,biology,70,80,55,60,90,Doctor (MBBS),Medium
+S010,biology,65,75,50,55,88,Nurse,Medium
+S011,teaching,68,92,70,55,95,Teacher / Professor,Medium
+S012,law,75,95,60,55,80,Lawyer / Advocate,Medium
+S013,marketing,65,88,85,55,90,Digital Marketing Manager,Medium
+S014,business,80,85,60,65,85,Product Manager,Medium
+S015,writing,60,95,85,50,75,Journalist,Medium
+S016,video,55,80,92,60,78,Content Creator / YouTuber,High
+S017,machines,88,65,60,85,55,Mechanical Engineer,High
+S018,building,85,70,75,80,60,Civil Engineer,High
+S019,security,90,70,50,92,55,Cybersecurity Analyst,High
+S020,cloud,88,68,48,90,52,Cloud Engineer (AWS / Azure),High
+S021,medicine,72,82,52,58,92,Pharmacist,Medium
+S022,psychology,65,88,70,50,95,Psychologist / Counsellor,Medium
+S023,sports,60,75,65,55,90,Sports Coach / Fitness Trainer,Medium
+S024,cooking,55,70,90,50,85,Chef,High
+S025,research,92,78,60,85,65,Research Scientist (ISRO / DRDO),High
+S026,government,80,88,55,70,82,Civil Services (IAS / IPS),Medium
+S027,fashion,58,78,95,45,72,Fashion Designer,High
+S028,animation,62,75,94,70,68,Animator / VFX Artist,High
+S029,banking,82,85,48,72,78,Banker (PO / Clerk),High
+S030,environment,78,80,68,70,88,Environmental Scientist,Medium

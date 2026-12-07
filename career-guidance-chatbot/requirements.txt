@@ -1,0 +1,7 @@
+# CareerPath AI — requirements
+# No third-party packages are needed. The chatbot is Python 3.9+ standard
+# library only (csv, re, math, json, http.server, urllib).
+# Optional, only if you want a real LLM call (see README):
+#   - Google Gemini: set GEMINI_API_KEY (no package needed, uses urllib)
+#   - OpenAI:        set OPENAI_API_KEY (no package needed, uses urllib)
+#   - Hugging Face:  set HF_TOKEN       (no package needed, uses urllib)
